@@ -16,22 +16,22 @@
   *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
 
   :root {
-    --bg:        #fff9f4;
-    --bg-soft:   #fff0f5;
-    --bg-warm:   #fdf3ec;
-    --pink-50:   #fff5f9;
-    --pink-100:  #ffe5ec;
-    --pink-200:  #ffd1dc;
-    --pink-300:  #ffafcc;
-    --rose:      #d8607f;
-    --rose-dk:   #b54866;
-    --line:      #f5d8dd;
-    --ink:       #5a3242;
-    --ink-soft:  #8a6076;
-    --gold:      #d4a373;
-    --shadow:    0 14px 30px -16px rgba(216, 96, 127, .25);
-    --shadow-sm: 0 4px 12px -6px rgba(216, 96, 127, .25);
-    --shadow-lg: 0 28px 60px -25px rgba(216, 96, 127, .4);
+    --bg:        #fbf6ec;
+    --bg-soft:   #f4ead7;
+    --bg-warm:   #f7eedd;
+    --beige-50:  #faf3e3;
+    --beige-100: #f1e5cd;
+    --beige-200: #e4d2af;
+    --beige-300: #cdb389;
+    --sand:      #a6845a;
+    --sand-dk:   #7d6240;
+    --line:      #ece0c7;
+    --ink:       #4a382a;
+    --ink-soft:  #8a7560;
+    --gold:      #c5a572;
+    --shadow:    0 14px 30px -16px rgba(125, 98, 64, .22);
+    --shadow-sm: 0 4px 12px -6px rgba(125, 98, 64, .20);
+    --shadow-lg: 0 28px 60px -25px rgba(125, 98, 64, .32);
     --max:       1140px;
   }
 
@@ -43,12 +43,12 @@
     font-family: 'Poppins', system-ui, sans-serif;
     color: var(--ink);
     background:
-      radial-gradient(ellipse 50% 35% at 8% 5%,   #fff0f5 0%, transparent 70%),
-      radial-gradient(ellipse 45% 30% at 92% 12%, #ece1f0 0%, transparent 70%),
-      radial-gradient(ellipse 50% 30% at 95% 55%, #ffe5ec 0%, transparent 70%),
-      radial-gradient(ellipse 45% 30% at 5% 55%,  #fdeede 0%, transparent 70%),
-      radial-gradient(ellipse 50% 30% at 30% 95%, #e2f0e8 0%, transparent 70%),
-      radial-gradient(ellipse 45% 28% at 80% 92%, #fef6dc 0%, transparent 70%),
+      radial-gradient(ellipse 50% 35% at 8% 5%,   #f5ead4 0%, transparent 70%),
+      radial-gradient(ellipse 45% 30% at 92% 12%, #ede2c9 0%, transparent 70%),
+      radial-gradient(ellipse 50% 30% at 95% 55%, #f3e8d0 0%, transparent 70%),
+      radial-gradient(ellipse 45% 30% at 5% 55%,  #f6ecd5 0%, transparent 70%),
+      radial-gradient(ellipse 50% 30% at 30% 95%, #ebe0c7 0%, transparent 70%),
+      radial-gradient(ellipse 45% 28% at 80% 92%, #f8efd1 0%, transparent 70%),
       radial-gradient(ellipse 40% 25% at 50% 50%, #ffffff 0%, transparent 70%),
       var(--bg);
     background-attachment: fixed;
@@ -58,13 +58,13 @@
   }
 
   h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 500; line-height: 1.2; color: var(--ink); }
-  .script { font-family: 'Dancing Script', cursive; color: var(--rose); font-weight: 700; }
+  .script { font-family: 'Dancing Script', cursive; color: var(--sand); font-weight: 700; }
   a { color: inherit; text-decoration: none; }
   button { font-family: inherit; cursor: pointer; }
 
   .eyebrow {
     font-family: 'Dancing Script', cursive;
-    color: var(--rose);
+    color: var(--sand);
     font-size: 1.2rem;
     margin-bottom: .4rem;
     font-weight: 600;
@@ -122,7 +122,7 @@
     font-style: italic;
     font-weight: 700;
     font-size: 1.4rem;
-    color: var(--rose);
+    color: var(--sand);
     white-space: nowrap;
   }
   .nav-links { display: flex; gap: 1.4rem; flex-wrap: wrap; }
@@ -131,9 +131,9 @@
     color: var(--ink-soft);
     transition: color .2s;
   }
-  .nav-links a:hover { color: var(--rose); }
+  .nav-links a:hover { color: var(--sand); }
   .nav-cta {
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white !important;
     padding: .55rem 1.1rem;
     border-radius: 999px;
@@ -154,17 +154,17 @@
     transition: all .25s;
   }
   .btn-primary {
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white;
     box-shadow: var(--shadow-sm);
   }
   .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
   .btn-ghost {
     background: white;
-    color: var(--rose);
-    border-color: var(--pink-200);
+    color: var(--sand);
+    border-color: var(--beige-200);
   }
-  .btn-ghost:hover { background: var(--pink-50); }
+  .btn-ghost:hover { background: var(--beige-50); }
 
   /* ── HERO ── */
   .hero {
@@ -184,14 +184,14 @@
     display: flex;
     gap: 1.6rem;
     padding-top: 1.2rem;
-    border-top: 1px dashed var(--pink-200);
+    border-top: 1px dashed var(--beige-200);
     flex-wrap: wrap;
   }
   .meta div { display: flex; flex-direction: column; }
   .meta strong {
     font-family: 'Playfair Display', serif;
     font-size: 1.4rem;
-    color: var(--rose);
+    color: var(--sand);
   }
   .meta span { font-size: .72rem; color: var(--ink-soft); }
   .hero-photo {
@@ -199,7 +199,7 @@
     width: 100%;
     max-width: 420px;
     margin: 0 auto;
-    background: linear-gradient(135deg, var(--pink-100), var(--pink-200));
+    background: linear-gradient(135deg, var(--beige-100), var(--beige-200));
     border-radius: 18px;
     overflow: hidden;
     box-shadow: var(--shadow-lg);
@@ -215,7 +215,7 @@
     position: absolute;
     bottom: 18px; left: 18px;
     background: white;
-    color: var(--rose);
+    color: var(--sand);
     padding: .5rem .9rem;
     border-radius: 999px;
     font-family: 'Dancing Script', cursive;
@@ -226,7 +226,7 @@
 
   /* ── TICKER ── */
   .ticker {
-    background: linear-gradient(90deg, var(--pink-300), var(--rose), var(--pink-300));
+    background: linear-gradient(90deg, var(--beige-300), var(--sand), var(--beige-300));
     color: white;
     overflow: hidden;
     padding: .85rem 0;
@@ -288,9 +288,9 @@
     place-items: center;
     font-size: 1.8rem;
   }
-  .usp.peach .usp-icon { background: linear-gradient(135deg, #fdeede, #f5c8a8); color: #b56a36; }
-  .usp.lavender .usp-icon { background: linear-gradient(135deg, #ece1f0, #d8c5e2); color: #8b6cb1; }
-  .usp.mint .usp-icon { background: linear-gradient(135deg, #e2f0e8, #b8d4c4); color: #5c8a72; }
+  .usp.peach .usp-icon { background: linear-gradient(135deg, #f6ead4, #e3c89c); color: #8c6839; }
+  .usp.lavender .usp-icon { background: linear-gradient(135deg, #ece4d3, #c8b594); color: #7a6c54; }
+  .usp.mint .usp-icon { background: linear-gradient(135deg, #ecead2, #b8a87e); color: #6e5d30; }
   .usp h3 { font-size: 1.1rem; margin-bottom: .4rem; }
   .usp p { color: var(--ink-soft); font-size: .9rem; }
   .usp-grid { grid-template-columns: repeat(3, 1fr); }
@@ -315,7 +315,7 @@
     border-radius: 50%;
     border: 8px solid white;
     box-shadow: var(--shadow-lg);
-    background: linear-gradient(135deg, var(--pink-200), var(--pink-300));
+    background: linear-gradient(135deg, var(--beige-200), var(--beige-300));
     overflow: hidden;
     transition: transform .4s;
   }
@@ -339,8 +339,8 @@
     padding: .35rem .85rem;
     border-radius: 999px;
     font-size: .8rem;
-    color: var(--rose);
-    border: 1px solid var(--pink-100);
+    color: var(--sand);
+    border: 1px solid var(--beige-100);
     box-shadow: var(--shadow-sm);
     transition: transform .2s;
   }
@@ -373,7 +373,7 @@
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 3rem;
-    color: var(--pink-200);
+    color: var(--beige-200);
     line-height: 1;
     position: absolute;
     top: 1rem; right: 1.2rem;
@@ -388,10 +388,10 @@
   .yaz {
     font-family: 'Playfair Display', serif;
     font-size: 2.2rem;
-    color: var(--rose);
+    color: var(--sand);
     width: 78px; height: 78px;
     margin: 0 auto 1rem;
-    border: 2px solid var(--pink-200);
+    border: 2px solid var(--beige-200);
     border-radius: 50%;
     display: grid;
     place-items: center;
@@ -443,7 +443,7 @@
   .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .card-photo {
     aspect-ratio: 4 / 5;
-    background: linear-gradient(135deg, var(--pink-100), var(--pink-200));
+    background: linear-gradient(135deg, var(--beige-100), var(--beige-200));
     overflow: hidden;
   }
   .card-photo img {
@@ -455,8 +455,8 @@
   .card-body { padding: 1rem 1.1rem 1.2rem; }
   .tag {
     display: inline-block;
-    background: var(--pink-100);
-    color: var(--rose);
+    background: var(--beige-100);
+    color: var(--sand);
     padding: .2rem .7rem;
     border-radius: 999px;
     font-size: .68rem;
@@ -481,7 +481,7 @@
   .entry:hover { transform: translateY(-3px); }
   .entry .date {
     font-family: 'Dancing Script', cursive;
-    color: var(--rose);
+    color: var(--sand);
     font-size: 1.05rem;
     margin-bottom: .4rem;
   }
@@ -514,7 +514,7 @@
     top: -10px; left: 18px;
     font-family: 'Playfair Display', serif;
     font-size: 4rem;
-    color: var(--pink-200);
+    color: var(--beige-200);
     line-height: 1;
   }
   .testi p {
@@ -532,7 +532,7 @@
   .testi-avatar {
     width: 38px; height: 38px;
     border-radius: 50%;
-    background: linear-gradient(135deg, var(--pink-200), var(--pink-300));
+    background: linear-gradient(135deg, var(--beige-200), var(--beige-300));
     display: grid;
     place-items: center;
     color: white;
@@ -584,12 +584,12 @@
     cursor: pointer;
     transition: color .2s;
   }
-  .faq-q:hover { color: var(--rose); }
+  .faq-q:hover { color: var(--sand); }
   .faq-q .plus {
     width: 24px; height: 24px;
     border-radius: 50%;
-    background: var(--pink-100);
-    color: var(--rose);
+    background: var(--beige-100);
+    color: var(--sand);
     display: grid;
     place-items: center;
     font-size: 1rem;
@@ -598,7 +598,7 @@
   }
   .faq-item.open .faq-q .plus {
     transform: rotate(45deg);
-    background: var(--rose);
+    background: var(--sand);
     color: white;
   }
   .faq-a {
@@ -626,7 +626,7 @@
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 1.5rem;
-    color: var(--pink-300);
+    color: var(--beige-300);
     font-weight: 700;
     display: block;
     margin-bottom: .2rem;
@@ -636,7 +636,7 @@
 
   /* ── NEWSLETTER ── */
   .newsletter {
-    background: linear-gradient(135deg, var(--pink-200), var(--rose));
+    background: linear-gradient(135deg, var(--beige-200), var(--sand));
     color: white;
     text-align: center;
     padding: 4rem 1.5rem;
@@ -699,7 +699,7 @@
     margin: 0 auto .6rem;
     line-height: 1.5;
   }
-  .quote .by { font-family: 'Dancing Script', cursive; color: var(--rose); font-size: 1rem; }
+  .quote .by { font-family: 'Dancing Script', cursive; color: var(--sand); font-size: 1rem; }
 
   /* ── CONTACT ── */
   .contact { padding: 4rem 1.5rem 5rem; }
@@ -724,8 +724,8 @@
   .contact-card textarea {
     font-family: inherit;
     font-size: .88rem;
-    background: var(--pink-50);
-    border: 1px solid var(--pink-100);
+    background: var(--beige-50);
+    border: 1px solid var(--beige-100);
     border-radius: 10px;
     padding: .8rem .95rem;
     color: var(--ink);
@@ -734,13 +734,13 @@
   }
   .contact-card input:focus, .contact-card textarea:focus {
     outline: none;
-    border-color: var(--pink-300);
+    border-color: var(--beige-300);
     background: white;
   }
   .contact-card form button { align-self: center; margin-top: .3rem; }
   .socials { margin-top: 1.4rem; font-size: .82rem; color: var(--ink-soft); }
-  .socials a { color: var(--rose); margin: 0 .3rem; }
-  .socials span { color: var(--pink-200); }
+  .socials a { color: var(--sand); margin: 0 .3rem; }
+  .socials span { color: var(--beige-200); }
 
   /* ── FOOTER ── */
   footer {
@@ -778,12 +778,12 @@
   .exam-row:hover { transform: translateX(4px); box-shadow: var(--shadow); }
   .exam-row.done {
     opacity: .55;
-    background: var(--pink-50);
+    background: var(--beige-50);
   }
   .exam-row.done .exam-subject { text-decoration: line-through; }
   .exam-date {
     text-align: center;
-    border-right: 1px dashed var(--pink-200);
+    border-right: 1px dashed var(--beige-200);
     padding-right: .8rem;
   }
   .exam-date .day {
@@ -795,7 +795,7 @@
   .exam-date .num {
     font-family: 'Playfair Display', serif;
     font-size: 1.6rem;
-    color: var(--rose);
+    color: var(--sand);
     font-weight: 700;
     line-height: 1;
   }
@@ -813,17 +813,17 @@
   .exam-time {
     font-size: .8rem;
     color: var(--ink-soft);
-    background: var(--pink-50);
+    background: var(--beige-50);
     padding: .3rem .7rem;
     border-radius: 999px;
-    border: 1px solid var(--pink-100);
+    border: 1px solid var(--beige-100);
     white-space: nowrap;
   }
   .exam-status {
     text-align: center;
     margin-top: 2rem;
     font-family: 'Dancing Script', cursive;
-    color: var(--rose);
+    color: var(--sand);
     font-size: 1.2rem;
   }
   @media (max-width: 540px) {
@@ -841,7 +841,7 @@
     font-family: 'Dancing Script', cursive;
     color: white;
     font-size: 2rem;
-    background: linear-gradient(135deg, var(--pink-200), var(--pink-300));
+    background: linear-gradient(135deg, var(--beige-200), var(--beige-300));
   }
 
   /* =====================================================
@@ -858,10 +858,10 @@
     height: 54px;
     padding: 0 20px 0 8px;
     border-radius: 999px;
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white;
     border: none;
-    box-shadow: 0 12px 28px -8px rgba(216, 96, 127, .55);
+    box-shadow: 0 12px 28px -8px rgba(125, 98, 64, .55);
     font-family: inherit;
     font-size: .9rem;
     font-weight: 500;
@@ -892,7 +892,7 @@
     max-height: calc(100vh - 130px);
     background: white;
     border-radius: 16px;
-    box-shadow: 0 25px 60px -15px rgba(216, 96, 127, .35);
+    box-shadow: 0 25px 60px -15px rgba(125, 98, 64, .35);
     border: 1px solid var(--line);
     display: flex;
     flex-direction: column;
@@ -905,7 +905,7 @@
   }
   .chat-window.open { transform: translateY(0) scale(1); opacity: 1; pointer-events: auto; }
   .chat-head {
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white;
     padding: .85rem 1rem;
     display: flex;
@@ -918,7 +918,7 @@
     background-image: url('img/photo4.jpg');
     background-size: cover;
     background-position: center 30%;
-    background-color: var(--pink-100);
+    background-color: var(--beige-100);
     border: 2px solid white;
     flex-shrink: 0;
     position: relative;
@@ -956,7 +956,7 @@
     flex: 1;
     padding: .9rem;
     overflow-y: auto;
-    background: var(--pink-50);
+    background: var(--beige-50);
     display: flex;
     flex-direction: column;
     gap: .3rem;
@@ -982,7 +982,7 @@
     border: 1px solid var(--line);
   }
   .chat-row.me .chat-msg {
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white;
     border-radius: 14px 14px 4px 14px;
   }
@@ -1013,7 +1013,7 @@
   }
   .chat-typing span {
     width: 6px; height: 6px;
-    background: var(--pink-300);
+    background: var(--beige-300);
     border-radius: 50%;
     animation: typing 1.2s infinite;
   }
@@ -1027,23 +1027,23 @@
     display: flex;
     gap: .35rem;
     padding: .5rem .8rem .25rem;
-    background: var(--pink-50);
+    background: var(--beige-50);
     overflow-x: auto;
   }
   .chat-quick::-webkit-scrollbar { display: none; }
   .chat-quick button {
     background: white;
-    border: 1px solid var(--pink-200);
+    border: 1px solid var(--beige-200);
     border-radius: 999px;
     padding: .3rem .75rem;
     font-size: .72rem;
-    color: var(--rose);
+    color: var(--sand);
     white-space: nowrap;
     flex-shrink: 0;
     transition: all .15s;
   }
   .chat-quick button:hover {
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white;
     border-color: transparent;
   }
@@ -1063,12 +1063,12 @@
     font-family: inherit;
     font-size: .85rem;
     color: var(--ink);
-    background: var(--pink-50);
+    background: var(--beige-50);
     min-width: 0;
   }
-  .chat-input input:focus { outline: none; border-color: var(--pink-300); background: white; }
+  .chat-input input:focus { outline: none; border-color: var(--beige-300); background: white; }
   .chat-input .send {
-    background: linear-gradient(135deg, var(--pink-300), var(--rose));
+    background: linear-gradient(135deg, var(--beige-300), var(--sand));
     color: white;
     border: none;
     width: 34px; height: 34px;
@@ -1166,25 +1166,25 @@
 <!-- USPs / WHY -->
 <section id="why" class="usps">
   <div class="head reveal">
-    <p class="eyebrow">waarom Rodyna</p>
+    <p class="eyebrow">mijn belofte</p>
     <h2>Wat ik je beloof</h2>
-    <p>Geen filters, geen fake. Alleen echte outfits, eerlijke tips en een vleugje matcha.</p>
+    <p>Geen filters, geen fake. Alleen eerlijke outfits, rustige rituelen en kleine momenten met ziel.</p>
   </div>
   <div class="usp-grid">
     <div class="usp peach reveal">
-      <div class="usp-icon">♡</div>
-      <h3>Lief meisje met dikke wangetjes</h3>
-      <p>Knijpbaar lief, altijd in voor een knuffel en een lach.</p>
+      <div class="usp-icon">✿</div>
+      <h3>Eerlijke modest fashion</h3>
+      <p>Echte outfits, geen perfect plaatje. Inclusief de gedachten achter elke keuze.</p>
     </div>
     <div class="usp lavender reveal reveal-delay-1">
-      <div class="usp-icon">✿</div>
-      <h3>Mooie billen</h3>
-      <p>Niet vergeten, ze heeft het ook. En ze weet het.</p>
+      <div class="usp-icon">♡</div>
+      <h3>Slow & soulful lifestyle</h3>
+      <p>Matcha ochtenden, rustige rituelen en kleine momentjes die ertoe doen.</p>
     </div>
     <div class="usp mint reveal reveal-delay-2">
-      <div class="usp-icon">✦</div>
-      <h3>Pittige tante</h3>
-      <p>Eigen mening, droge humor en niet bang om te zeggen wat ze denkt.</p>
+      <div class="usp-icon">ⵣ</div>
+      <h3>Marokkaanse warmte</h3>
+      <p>Amazigh wortels die elk verhaal, elke outfit en elke matcha kleur geven.</p>
     </div>
   </div>
 </section>
@@ -1273,9 +1273,9 @@
     <article class="card reveal reveal-delay-3">
       <div class="card-photo"><img src="img/photo2.jpg" alt="" onerror="this.replaceWith(makePh('♡'))" /></div>
       <div class="card-body">
-        <span class="tag">cute</span>
-        <h3>Pink hijab moment</h3>
-        <p>Dusty pink hijab en gouden ringetjes.</p>
+        <span class="tag">soft</span>
+        <h3>Champagne hijab</h3>
+        <p>Zachte champagne hijab met gouden ringetjes.</p>
       </div>
     </article>
   </div>
@@ -1398,7 +1398,7 @@
     <article class="entry reveal">
       <p class="date">12 mei</p>
       <h3>Matcha ochtend</h3>
-      <p>Vanochtend matcha met havermelk en aardbei gemaakt. Roze, groen en cream in één glas.</p>
+      <p>Vanochtend matcha met havermelk en aardbei gemaakt. Zachte tinten in één glas.</p>
     </article>
     <article class="entry reveal reveal-delay-1">
       <p class="date">8 mei</p>
@@ -1700,18 +1700,18 @@
         'Tijdloos en altijd goed ✿'
       ],
       feest: [
-        'Voor een feest: een satijnen abaya in champagne of dusty rose ♡',
+        'Voor een feest: een satijnen abaya in champagne of warm caramel ♡',
         'Statement gouden oorbellen, een clutch en heels of mooie mules.',
         'Mascara, een lichte highlighter en lipgloss. Klaar om te shinen ✿'
       ],
       bruiloft: [
-        'Voor een bruiloft: een geborduurde kaftan in beige, champagne of poederroze ✿',
+        'Voor een bruiloft: een geborduurde kaftan in beige, champagne of zacht karamel ✿',
         'Combineer met gouden sieraden, een satijnen hijab en heels.',
         'Vergeet de henna niet ♡'
       ],
       date: [
-        'Voor een date: een lange wijde jurk in cream of dusty pink, oversized cardigan eroverheen ♡',
-        'Een dunne goudkleurige ketting, parfum met vanille en lipgloss met een zachte pink tint.',
+        'Voor een date: een lange wijde jurk in cream of zacht beige, oversized cardigan eroverheen ♡',
+        'Een dunne goudkleurige ketting, parfum met vanille en lipgloss met een zachte nude tint.',
         'Soft, romantisch en zo jij ✿'
       ],
       casual: [
@@ -1790,7 +1790,7 @@
     // matcha
     if (/(matcha|drink|drinken|koffie|thee|haver|aardbei|smoothie)/.test(k))
       return [pick(['Aaah matcha! ✿', 'Yes mijn favoriet ♡']),
-              'Matcha met havermelk en aardbei is mijn ochtendritueel. Romig, lichtzoet en zo mooi roze en groen in een glas.',
+              'Matcha met havermelk en aardbei is mijn ochtendritueel. Romig, lichtzoet en pasteltinten in een glas.',
               pick(['Drink jij ook matcha?', 'Heb jij favoriete drankjes?'])];
 
     // amazigh / roots
@@ -1809,7 +1809,7 @@
 
     // colors
     if (/(kleur|kleuren|favoriete kleur|lievelingskleur)/.test(k))
-      return [pick(['Cream, mocha en zacht goud ♡', 'Pastel roze, beige en cream zijn mijn vibe ✿']),
+      return [pick(['Cream, mocha en zacht goud ♡', 'Warme neutrals, beige en champagne zijn mijn vibe ✿']),
               'Alles wat warm en aards voelt.'];
 
     // perfume
